@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:overScrollMode="never">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:paddingHorizontal="28dp" android:paddingTop="56dp" android:paddingBottom="28dp">
+            <ImageView android:layout_width="56dp" android:layout_height="56dp" android:contentDescription="Logo ORMAWASMART" android:src="@drawable/logo_ormawa" />
+            <TextView android:fontFamily="@font/inter_bold" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Buat akun Pengurus" android:textColor="@color/text_primary" android:textSize="26sp" android:layout_marginTop="12dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:text="Akun Pembina dibuat oleh admin kampus." android:textColor="@color/text_secondary" android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:background="@drawable/bg_sheet_top" android:orientation="vertical" android:padding="28dp">
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilName" style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nama lengkap">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etName" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textPersonName" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilEmail" style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Email">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etEmail" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textEmailAddress" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilOrg" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Pilih organisasi"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                app:endIconDrawable="@drawable/ic_arrow_drop_down" app:endIconMode="custom" app:endIconContentDescription="Pilih organisasi">
+                <!-- Bukan edit teks: diketuk untuk membuka daftar organisasi (dialog), nama panjang boleh 2-3 baris -->
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etOrg" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:clickable="true" android:cursorVisible="false" android:focusable="false" android:inputType="none"
+                    android:maxLines="3" android:textColor="@color/text_primary" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilJabatan" style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Jabatan (opsional)">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etJabatan" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilPassword" style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                android:hint="Password (min. 6 karakter)" app:endIconMode="password_toggle">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPassword" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textPassword" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilPassword2" style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Ulangi password"
+                app:endIconMode="password_toggle">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPassword2" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="textPassword" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnRegister" style="@style/PrimaryButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Daftar" />
+                <ProgressBar android:id="@+id/progress" android:layout_width="28dp" android:layout_height="28dp" android:layout_gravity="center"
+                    android:indeterminateTint="@color/white" android:visibility="gone" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

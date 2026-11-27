@@ -1,0 +1,156 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="ShapeSmall" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+    <style name="ShapeMedium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="ShapeLarge" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="ShapeThumb" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="Theme.Ormawa" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_light</item>
+        <item name="colorOnPrimaryContainer">@color/primary_dark</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryContainer">@color/primary_light</item>
+        <item name="colorOnSecondaryContainer">@color/primary_dark</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOutline">@color/field_stroke</item>
+        <item name="colorOutlineVariant">@color/divider</item>
+        <!-- Kontras teks: utama #0F172A, sekunder #475569 -->
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorTertiary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeSmall</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeMedium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeLarge</item>
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="textAppearanceHeadlineLarge">@style/TA.Semibold.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TA.Semibold.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TA.Semibold.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TA.Semibold.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TA.Semibold.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TA.Semibold.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TA.Regular.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TA.Regular.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TA.Regular.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TA.Semibold.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TA.Medium.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TA.Medium.LabelSmall</item>
+        <item name="chipStyle">@style/Chip.Filter</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Ormawa.Dialog</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.Ormawa.Button.Outlined</item>
+        <item name="bottomNavigationStyle">@style/BottomNav</item>
+    </style>
+
+    <style name="Theme.Ormawa.Splash" parent="Theme.Ormawa">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- Bilah navigasi transparan agar lingkaran hiasan di bg_splash tidak terpotong warna solid -->
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <!-- Layar dengan header gradient (Main, Riwayat): status bar menyatu dengan header -->
+    <style name="Theme.Ormawa.Header" parent="Theme.Ormawa">
+        <item name="android:statusBarColor">@color/header_top</item>
+    </style>
+
+    <!-- Layar dengan toolbar putih (Detail, Form, LPJ) -->
+    <style name="Theme.Ormawa.Toolbar" parent="Theme.Ormawa">
+        <item name="android:statusBarColor">@color/surface</item>
+    </style>
+
+    <!-- Dialog: latar putih bersih (bukan lavender) agar kolom isian dan teks tegas -->
+    <style name="ThemeOverlay.Ormawa.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+    </style>
+
+    <!-- Tombol outline: garis biru tebal agar jelas di atas latar terang -->
+    <style name="Widget.Ormawa.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+
+    <style name="Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="strokeColor">@color/divider</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="shapeAppearance">@style/ShapeMedium</item>
+        <item name="rippleColor">@color/primary_light</item>
+    </style>
+
+    <style name="Chip.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
+        <item name="chipStrokeColor">@color/divider</item>
+        <item name="chipBackgroundColor">@color/surface</item>
+    </style>
+
+    <style name="BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/surface</item>
+        <item name="elevation">12dp</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="itemTextAppearanceActive">@style/TA.BottomNav.Active</item>
+        <item name="itemTextAppearanceInactive">@style/TA.BottomNav.Inactive</item>
+    </style>
+
+    <style name="SectionTitle">
+        <item name="android:textSize">17sp</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="Caption">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="PrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+    </style>
+
+    <!-- Tipografi: Inter. Judul/angka = SemiBold/Bold, teks biasa = Regular/Medium -->
+    <style name="TA.Semibold.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge"><item name="android:fontFamily">@font/inter_bold</item><item name="android:textColor">@color/text_primary</item></style>
+    <style name="TA.Semibold.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium"><item name="android:fontFamily">@font/inter_bold</item><item name="android:textColor">@color/text_primary</item></style>
+    <style name="TA.Semibold.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall"><item name="android:fontFamily">@font/inter_bold</item><item name="android:textColor">@color/text_primary</item></style>
+    <style name="TA.Semibold.TitleLarge" parent="TextAppearance.Material3.TitleLarge"><item name="android:fontFamily">@font/inter_bold</item><item name="android:textColor">@color/text_primary</item></style>
+    <style name="TA.Semibold.TitleMedium" parent="TextAppearance.Material3.TitleMedium"><item name="android:fontFamily">@font/inter_semibold</item><item name="android:textColor">@color/text_primary</item></style>
+    <style name="TA.Semibold.TitleSmall" parent="TextAppearance.Material3.TitleSmall"><item name="android:fontFamily">@font/inter_semibold</item><item name="android:textColor">@color/text_primary</item></style>
+    <style name="TA.Regular.BodyLarge" parent="TextAppearance.Material3.BodyLarge"><item name="android:fontFamily">@font/inter_regular</item><item name="android:textColor">@color/text_primary</item></style>
+    <style name="TA.Regular.BodyMedium" parent="TextAppearance.Material3.BodyMedium"><item name="android:fontFamily">@font/inter_regular</item><item name="android:textColor">@color/text_primary</item></style>
+    <style name="TA.Regular.BodySmall" parent="TextAppearance.Material3.BodySmall"><item name="android:fontFamily">@font/inter_regular</item><item name="android:textColor">@color/text_secondary</item></style>
+    <style name="TA.Semibold.LabelLarge" parent="TextAppearance.Material3.LabelLarge"><item name="android:fontFamily">@font/inter_semibold</item></style>
+    <style name="TA.Medium.LabelMedium" parent="TextAppearance.Material3.LabelMedium"><item name="android:fontFamily">@font/inter_medium</item></style>
+    <style name="TA.Medium.LabelSmall" parent="TextAppearance.Material3.LabelSmall"><item name="android:fontFamily">@font/inter_medium</item></style>
+    <style name="TA.Bold.Toolbar" parent="TextAppearance.Material3.TitleLarge"><item name="android:textSize">18sp</item><item name="android:fontFamily">@font/inter_bold</item><item name="android:textColor">@color/text_primary</item></style>
+    <style name="TA.BottomNav.Active" parent="TextAppearance.Material3.LabelMedium"><item name="android:fontFamily">@font/inter_bold</item></style>
+    <style name="TA.BottomNav.Inactive" parent="TextAppearance.Material3.LabelMedium"><item name="android:fontFamily">@font/inter_semibold</item></style>
+</resources>

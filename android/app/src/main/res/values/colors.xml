@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1E40AF</color>
+    <color name="primary_light">#E3ECFF</color>
+    <color name="secondary">#16A34A</color>
+    <color name="bg">#F3F6FE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="divider">#CBD5E1</color>
+    <color name="danger">#DC2626</color>
+    <color name="warning">#D97706</color>
+    <color name="success">#16A34A</color>
+    <color name="st_draft">#475569</color>
+    <color name="st_diajukan">#D97706</color>
+    <color name="st_disetujui">#2563EB</color>
+    <color name="st_ditolak">#DC2626</color>
+    <color name="st_lpj">#7C3AED</color>
+    <color name="st_selesai">#16A34A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="tint_blue">#E8F0FF</color>
+    <color name="tint_orange">#FFF1DC</color>
+    <color name="tint_green">#DDF6E8</color>
+    <color name="tint_purple">#EFE6FF</color>
+    <color name="tint_red">#FFE4E4</color>
+    <color name="brand_navy">#0B1F5C</color>
+    <color name="brand_cyan">#12B5F0</color>
+
+    <!-- Varian TEKS yang lolos kontras WCAG AA (>= 4.5:1) di atas latar putih / chip transparan -->
+    <color name="success_text">#15803D</color>
+    <color name="warning_text">#B45309</color>
+    <color name="brand_cyan_text">#0284C7</color>
+    <color name="st_draft_text">#334155</color>
+    <color name="st_diajukan_text">#B45309</color>
+    <color name="st_disetujui_text">#1D4ED8</color>
+    <color name="st_ditolak_text">#B91C1C</color>
+    <color name="st_lpj_text">#6D28D9</color>
+    <color name="st_selesai_text">#15803D</color>
+    <!-- Warna status bar mengikuti ujung atas gradient header -->
+    <color name="header_top">#E4EDFF</color>
+    <!-- Garis tepi kolom isian & tombol outline: kontras >= 4,7:1 terhadap putih -->
+    <color name="field_stroke">#64748B</color>
+    <color name="banner_danger_bg">#FEECEC</color>
+</resources>

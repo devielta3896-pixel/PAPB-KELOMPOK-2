@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Item dropdown organisasi: teks panjang boleh turun baris, kontras tinggi -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp"
+    android:fontFamily="@font/inter_medium" android:gravity="center_vertical"
+    android:paddingHorizontal="16dp" android:paddingVertical="12dp"
+    android:textColor="@color/text_primary" android:textSize="14sp" />

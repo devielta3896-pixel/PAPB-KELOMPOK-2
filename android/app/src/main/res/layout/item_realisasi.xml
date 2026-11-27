@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@+id/ivBukti" android:layout_width="64dp" android:layout_height="64dp"
+            android:background="@color/primary_light" android:padding="1dp" android:scaleType="centerCrop" app:shapeAppearance="@style/ShapeThumb"
+            app:strokeColor="@color/divider" app:strokeWidth="1dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:fontFamily="@font/inter_semibold" android:id="@+id/tvNama" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="14sp" />
+            <TextView android:fontFamily="@font/inter_semibold" android:id="@+id/tvJumlah" android:fontFeatureSettings="tnum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/primary" android:textSize="15sp" />
+            <TextView android:fontFamily="@font/inter_medium" android:id="@+id/tvKet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="12sp" />
+        </LinearLayout>
+        <ImageButton android:id="@+id/btnDelete" android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Hapus" android:src="@drawable/ic_delete" android:tint="@color/danger" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

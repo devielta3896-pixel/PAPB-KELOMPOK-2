@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg" android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/surface" android:elevation="2dp" app:navigationIcon="@drawable/ic_back" app:navigationIconTint="@color/text_primary" app:titleTextColor="@color/text_primary" app:titleTextAppearance="@style/TA.Bold.Toolbar" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@+id/swipe" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.core.widget.NestedScrollView android:id="@+id/content" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+                    <com.google.android.material.imageview.ShapeableImageView android:id="@+id/ivBanner" android:layout_width="match_parent" android:layout_height="180dp"
+                        android:layout_marginHorizontal="16dp" android:layout_marginTop="12dp" android:background="@color/primary_light" android:scaleType="centerCrop"
+                        android:visibility="gone" app:shapeAppearance="@style/ShapeLarge" />
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingTop="16dp" android:paddingBottom="4dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                            <TextView android:fontFamily="@font/inter_bold" android:id="@+id/tvJudul" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/text_primary" android:textSize="22sp" />
+                        </LinearLayout>
+                        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:overScrollMode="never" android:scrollbars="none">
+                            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                                <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_status"
+                                android:fontFamily="@font/inter_semibold" android:paddingHorizontal="12dp" android:paddingVertical="5dp" android:textSize="12sp" />
+                                <TextView android:id="@+id/tvStatusLpj" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:visibility="gone" android:background="@drawable/bg_status"
+                                android:fontFamily="@font/inter_semibold" android:paddingHorizontal="12dp" android:paddingVertical="5dp" android:textSize="12sp" />
+                            </LinearLayout>
+                        </HorizontalScrollView>
+                        <TextView android:fontFamily="@font/inter_medium" android:id="@+id/tvMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:lineSpacingExtra="4dp" android:textColor="@color/text_secondary" android:textSize="13sp" />
+                        <TextView style="@style/SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Deskripsi" />
+                        <TextView android:id="@+id/tvDeskripsi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/text_secondary" android:textSize="14sp" />
+                        <TextView android:fontFamily="@font/inter_semibold" android:id="@+id/tvCatatan" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/bg_catatan" android:padding="12dp" android:textColor="@color/text_primary" android:textSize="13sp" android:visibility="gone" />
+                        <LinearLayout android:id="@+id/bannerRevisi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                            android:background="@drawable/bg_banner_revisi" android:orientation="vertical" android:padding="14dp" android:visibility="gone">
+                            <TextView android:id="@+id/tvBannerTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="@font/inter_bold"
+                                android:text="LPJ ditolak - perlu revisi" android:textColor="@color/st_ditolak_text" android:textSize="15sp" />
+                            <TextView android:id="@+id/tvBannerNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+                                android:fontFamily="@font/inter_semibold" android:textColor="@color/text_primary" android:textSize="13sp" />
+                            <TextView android:id="@+id/tvBannerHint" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+                                android:fontFamily="@font/inter_medium" android:textColor="@color/text_secondary" android:textSize="12sp" />
+                            <com.google.android.material.button.MaterialButton android:id="@+id/btnRevisi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                                android:text="Perbaiki LPJ" app:icon="@drawable/ic_edit" app:iconTint="@color/white" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <com.google.android.material.card.MaterialCardView style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16dp" android:layout_marginTop="12dp" app:strokeWidth="0dp" app:cardElevation="1dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                            <TextView style="@style/SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Monitor anggaran" />
+                            <TextView android:fontFamily="@font/inter_bold" android:id="@+id/tvSerapan" android:fontFeatureSettings="tnum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textColor="@color/primary" android:textSize="26sp" />
+                            <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/pb" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" app:indicatorColor="@color/primary" app:trackColor="@color/primary_light" app:trackCornerRadius="6dp" app:trackThickness="10dp" />
+                            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:orientation="horizontal">
+                                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                                    <TextView style="@style/Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rencana" />
+                                    <TextView android:fontFamily="@font/inter_semibold" android:id="@+id/tvRencana" android:fontFeatureSettings="tnum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="13sp" />
+                                </LinearLayout>
+                                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                                    <TextView style="@style/Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Realisasi" />
+                                    <TextView android:fontFamily="@font/inter_semibold" android:id="@+id/tvRealisasi" android:fontFeatureSettings="tnum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/primary" android:textSize="13sp" />
+                                </LinearLayout>
+                                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                                    <TextView style="@style/Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sisa" />
+                                    <TextView android:fontFamily="@font/inter_semibold" android:id="@+id/tvSisa" android:fontFeatureSettings="tnum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/success_text" android:textSize="13sp" />
+                                </LinearLayout>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingHorizontal="16dp" android:paddingBottom="24dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView style="@style/SectionTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Rencana Anggaran (RAB)" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnAddAnggaran" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Item" app:icon="@drawable/ic_add" app:iconTint="@color/primary" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@+id/listAnggaran" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                    <TextView style="@style/Caption" android:id="@+id/tvAnggaranKosong" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textSize="13sp" android:text="Belum ada item anggaran." android:visibility="gone" />
+
+                    <TextView android:id="@+id/tvRealisasiTitle" style="@style/SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Realisasi &amp; Bukti" />
+                    <LinearLayout android:id="@+id/listRealisasi" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                    <TextView style="@style/Caption" android:id="@+id/tvRealisasiKosong" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textSize="13sp" android:text="Belum ada realisasi." android:visibility="gone" />
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView style="@style/SectionTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Dokumentasi" />
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnAddDok" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Foto" app:icon="@drawable/ic_photo" app:iconTint="@color/primary" />
+                    </LinearLayout>
+                    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvDok" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+                    <TextView style="@style/Caption" android:id="@+id/tvDokKosong" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textSize="13sp" android:text="Belum ada foto dokumentasi." android:visibility="gone" />
+
+                    <TextView style="@style/SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Riwayat Persetujuan" />
+                    <LinearLayout android:id="@+id/listPersetujuan" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="8dp" />
+                    <TextView style="@style/Caption" android:id="@+id/tvPersetujuanKosong" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textSize="13sp" android:text="Belum ada keputusan." android:visibility="gone" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+        <include android:id="@+id/state" layout="@layout/layout_state" />
+    </FrameLayout>
+
+    <LinearLayout android:id="@+id/actionBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/surface"
+        android:elevation="12dp" android:orientation="horizontal" android:padding="12dp" android:visibility="gone" />
+</LinearLayout>

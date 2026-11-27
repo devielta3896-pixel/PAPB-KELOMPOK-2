@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_header"
+        android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="40dp" android:paddingBottom="20dp">
+        <FrameLayout android:layout_width="92dp" android:layout_height="92dp" android:background="@drawable/bg_avatar" android:elevation="4dp">
+            <TextView android:id="@+id/tvInitial" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:fontFamily="@font/inter_bold" android:gravity="center" android:textColor="@color/white" android:textSize="38sp" />
+        </FrameLayout>
+        <TextView android:fontFamily="@font/inter_bold" android:id="@+id/tvName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:textColor="@color/text_primary" android:textSize="20sp" />
+        <TextView android:id="@+id/tvRole" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+            android:background="@drawable/bg_status" android:backgroundTint="@color/primary_light" android:fontFamily="@font/inter_semibold"
+            android:paddingHorizontal="14dp" android:paddingVertical="4dp" android:textColor="@color/primary" android:textSize="12sp" />
+        <TextView android:fontFamily="@font/inter_medium" android:id="@+id/tvEmail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+            android:textColor="@color/text_secondary" android:textSize="13sp" />
+    </LinearLayout>
+
+    <com.google.android.material.card.MaterialCardView style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp" app:cardBackgroundColor="@color/primary_light" app:strokeWidth="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+            <FrameLayout android:layout_width="44dp" android:layout_height="44dp" android:background="@drawable/bg_circle_white">
+                <ImageView android:layout_width="30dp" android:layout_height="30dp" android:layout_gravity="center" android:contentDescription="Logo organisasi" android:src="@drawable/logo_ormawa" />
+            </FrameLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                <TextView style="@style/Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Organisasi" />
+                <TextView android:id="@+id/tvOrg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter_semibold" android:textColor="@color/text_primary" android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp" android:layout_marginTop="12dp" app:strokeWidth="0dp" app:cardElevation="1dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="6dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:contentDescription="Jabatan" android:src="@drawable/ic_primary_person" />
+                <TextView android:fontFamily="@font/inter_semibold" android:id="@+id/tvJabatan" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:textColor="@color/text_primary" android:textSize="15sp" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginHorizontal="12dp" android:background="@color/divider" />
+
+            <LinearLayout android:id="@+id/rowRiwayat" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:contentDescription="Riwayat" android:src="@drawable/ic_history" android:tint="@color/primary" />
+                <TextView android:fontFamily="@font/inter_semibold" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:text="Riwayat Aktivitas" android:textColor="@color/text_primary" android:textSize="15sp" />
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:contentDescription="Buka" android:src="@drawable/ic_chevron" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginHorizontal="12dp" android:background="@color/divider" />
+
+            <LinearLayout android:id="@+id/rowTentang" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:contentDescription="Tentang" android:src="@drawable/ic_primary_doc" />
+                <TextView android:fontFamily="@font/inter_semibold" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:text="Tentang Aplikasi" android:textColor="@color/text_primary" android:textSize="15sp" />
+                <ImageView android:layout_width="20dp" android:layout_height="20dp" android:contentDescription="Buka" android:src="@drawable/ic_chevron" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginHorizontal="12dp" android:background="@color/divider" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:contentDescription="Server" android:src="@drawable/ic_primary_place" />
+                <TextView android:fontFamily="@font/inter_medium" android:id="@+id/tvServer" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="14dp" android:layout_weight="1" android:textColor="@color/text_secondary" android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnLogout" style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="match_parent" android:layout_height="56dp" android:layout_margin="16dp" android:layout_marginTop="20dp" android:text="Keluar"
+        android:textColor="@color/danger" app:icon="@drawable/ic_logout" app:iconTint="@color/danger" app:strokeColor="@color/danger" />
+</LinearLayout>
+</ScrollView>

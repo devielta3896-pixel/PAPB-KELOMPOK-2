@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:gravity="center" android:orientation="vertical" android:padding="32dp">
+
+    <FrameLayout android:layout_width="96dp" android:layout_height="96dp" android:background="@drawable/bg_circle_white" android:elevation="8dp">
+        <ImageView android:layout_width="62dp" android:layout_height="62dp" android:layout_gravity="center"
+            android:contentDescription="Logo ORMAWASMART" android:src="@drawable/logo_ormawa" />
+    </FrameLayout>
+    <com.ormawasmart.app.util.BrandText android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:letterSpacing="0.08" android:textSize="22sp" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32dp"
+        android:fontFamily="@font/inter_bold" android:text="Satu alur, tiga langkah"
+        android:textColor="@color/text_primary" android:textSize="22sp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+        android:text="Dari proposal sampai pertanggungjawaban" android:textColor="@color/text_secondary" android:textSize="13sp" />
+
+    <TextView android:id="@+id/chip1" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="28dp" android:alpha="0" android:background="@drawable/bg_card" android:elevation="2dp"
+        android:fontFamily="@font/inter_medium" android:paddingHorizontal="22dp" android:paddingVertical="16dp"
+        android:text="1   Ajukan proposal &amp; RAB" android:textColor="@color/text_primary" android:textSize="15sp" />
+    <TextView android:id="@+id/chip2" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:alpha="0" android:background="@drawable/bg_card" android:elevation="2dp"
+        android:fontFamily="@font/inter_medium" android:paddingHorizontal="22dp" android:paddingVertical="16dp"
+        android:text="2   Catat realisasi &amp; bukti nota" android:textColor="@color/text_primary" android:textSize="15sp" />
+    <TextView android:id="@+id/chip3" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:alpha="0" android:background="@drawable/bg_card" android:elevation="2dp"
+        android:fontFamily="@font/inter_medium" android:paddingHorizontal="22dp" android:paddingVertical="16dp"
+        android:text="3   LPJ tersusun otomatis" android:textColor="@color/text_primary" android:textSize="15sp" />
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/bar"
+        android:layout_width="220dp" android:layout_height="wrap_content" android:layout_marginTop="40dp"
+        android:max="100" app:indicatorColor="@color/primary" app:trackColor="@color/primary_light"
+        app:trackCornerRadius="4dp" app:trackThickness="6dp" />
+    <TextView android:id="@+id/tvLoad" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:text="Menyiapkan aplikasi..." android:textColor="@color/text_secondary" android:textSize="12sp" />
+</LinearLayout>

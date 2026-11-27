@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+    android:paddingHorizontal="20dp" android:paddingTop="8dp" android:paddingBottom="4dp">
+    <!-- Kolom isian dengan border jelas (outline #64748B, fokus biru 2dp) dan latar putih -->
+    <com.google.android.material.textfield.TextInputLayout android:id="@+id/til" style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Catatan"
+        app:boxBackgroundColor="@color/surface" app:boxStrokeColor="@color/field_stroke" app:boxStrokeWidth="1.5dp" app:boxStrokeWidthFocused="2dp"
+        app:counterEnabled="true" app:counterMaxLength="1000" app:hintTextColor="@color/primary_dark">
+        <com.google.android.material.textfield.TextInputEditText android:id="@+id/et" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="top|start" android:inputType="textMultiLine|textCapSentences" android:maxLength="1000" android:minLines="4"
+            android:textColor="@color/text_primary" android:textSize="15sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

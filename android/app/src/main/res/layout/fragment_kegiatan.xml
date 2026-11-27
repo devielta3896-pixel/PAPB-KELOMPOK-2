@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_header"
+            android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingTop="20dp" android:paddingBottom="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:fontFamily="@font/inter_bold" android:id="@+id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Kegiatan" android:textColor="@color/text_primary" android:textSize="22sp" />
+                <TextView android:fontFamily="@font/inter_medium" android:id="@+id/tvSubtitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary" android:textSize="13sp" />
+                </LinearLayout>
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnSelect" style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pilih" android:visibility="gone"
+                    app:icon="@drawable/ic_check" />
+            </LinearLayout>
+            <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" app:hintEnabled="false" app:boxBackgroundColor="@color/white" app:boxBackgroundMode="outline"
+                app:boxCornerRadiusTopStart="28dp" app:boxCornerRadiusTopEnd="28dp" app:boxCornerRadiusBottomStart="28dp" app:boxCornerRadiusBottomEnd="28dp"
+                app:boxStrokeWidth="1dp" app:boxStrokeWidthFocused="2dp" app:startIconDrawable="@drawable/ic_search" app:endIconMode="clear_text">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etSearch" android:hint="Cari kegiatan..." android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:imeOptions="actionSearch" android:inputType="text" android:maxLines="1" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none">
+            <com.google.android.material.chip.ChipGroup android:id="@+id/chipGroup" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:paddingHorizontal="16dp" android:paddingVertical="4dp"
+                app:chipSpacingHorizontal="8dp" app:selectionRequired="true" app:singleLine="true" app:singleSelection="true" />
+        </HorizontalScrollView>
+
+        <com.google.android.material.card.MaterialCardView android:id="@+id/cardTotal" style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp" android:layout_marginTop="8dp" android:visibility="gone" app:strokeWidth="0dp" app:cardElevation="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Total Realisasi" />
+                        <TextView android:fontFamily="@font/inter_semibold" android:id="@+id/tvTotalRealisasi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="22sp" />
+                    </LinearLayout>
+                    <TextView android:fontFamily="@font/inter_bold" android:id="@+id/tvTotalPersen" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@drawable/bg_status" android:backgroundTint="@color/tint_green" android:paddingHorizontal="12dp" android:paddingVertical="3dp" android:textColor="@color/success_text" android:textSize="13sp" />
+                </LinearLayout>
+                <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@+id/pbTotal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                    app:indicatorColor="@color/primary" app:trackColor="@color/primary_light" app:trackCornerRadius="5dp" app:trackThickness="10dp" />
+                <TextView android:fontFamily="@font/inter_semibold" android:id="@+id/tvTotalRencana" style="@style/Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout android:id="@+id/selectionBar" android:layout_width="match_parent" android:layout_height="56dp"
+            android:background="@color/primary_dark" android:gravity="center_vertical" android:orientation="horizontal"
+            android:paddingHorizontal="8dp" android:visibility="gone">
+            <ImageButton android:id="@+id/btnCancelSel" android:layout_width="44dp" android:layout_height="44dp"
+                android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Batal" android:src="@drawable/ic_close" android:tint="@color/white" />
+            <TextView android:id="@+id/tvSelCount" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:fontFamily="@font/inter_semibold" android:paddingStart="8dp" android:text="0 dipilih" android:textColor="@color/white" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSelAll" style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pilih semua" android:textColor="@color/white" />
+            <ImageButton android:id="@+id/btnDeleteSel" android:layout_width="44dp" android:layout_height="44dp"
+                android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Hapus" android:src="@drawable/ic_delete" android:tint="@color/white" />
+        </LinearLayout>
+
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@+id/swipe" android:layout_width="match_parent" android:layout_height="match_parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv" android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:clipToPadding="false" android:paddingHorizontal="16dp" android:paddingTop="8dp" android:paddingBottom="96dp" />
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+            <include android:id="@+id/state" layout="@layout/layout_state" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:id="@+id/fabAdd"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|end"
+        android:layout_margin="20dp" android:text="Tambah Kegiatan" android:textColor="@color/white"
+        app:icon="@drawable/ic_add" app:iconTint="@color/white" app:backgroundTint="@color/primary" />
+</FrameLayout>

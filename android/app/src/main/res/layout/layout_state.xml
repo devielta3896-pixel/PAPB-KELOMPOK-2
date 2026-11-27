@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <ProgressBar android:id="@+id/progress" android:layout_width="40dp" android:layout_height="40dp"
+        android:layout_gravity="center" android:indeterminateTint="@color/primary" android:visibility="gone" />
+
+    <LinearLayout android:id="@+id/emptyGroup" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:gravity="center_horizontal" android:orientation="vertical"
+        android:padding="32dp" android:visibility="gone">
+        <FrameLayout android:layout_width="88dp" android:layout_height="88dp" android:background="@drawable/bg_icon_circle">
+            <ImageView android:layout_width="44dp" android:layout_height="44dp" android:layout_gravity="center"
+                android:contentDescription="Kosong" android:src="@drawable/ic_inbox" />
+        </FrameLayout>
+        <TextView android:id="@+id/tvEmpty" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:gravity="center" android:text="Belum ada data"
+            android:textColor="@color/text_secondary" android:textSize="14sp" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/errorGroup" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center" android:gravity="center_horizontal" android:orientation="vertical"
+        android:padding="32dp" android:visibility="gone">
+        <FrameLayout android:layout_width="88dp" android:layout_height="88dp" android:background="@drawable/bg_icon_circle">
+            <ImageView android:layout_width="44dp" android:layout_height="44dp" android:layout_gravity="center"
+                android:contentDescription="Error" android:src="@drawable/ic_warning" />
+        </FrameLayout>
+        <TextView android:id="@+id/tvError" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:gravity="center" android:text="Terjadi kesalahan"
+            android:textColor="@color/text_secondary" android:textSize="14sp" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnRetry"
+            style="@style/Widget.Material3.Button.TonalButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Coba lagi" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true" android:overScrollMode="never">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="64dp" android:paddingBottom="36dp">
+            <FrameLayout android:layout_width="96dp" android:layout_height="96dp" android:background="@drawable/bg_circle_white" android:elevation="6dp">
+                <ImageView android:layout_width="62dp" android:layout_height="62dp" android:layout_gravity="center"
+                    android:contentDescription="Logo ORMAWASMART" android:src="@drawable/logo_ormawa" />
+            </FrameLayout>
+            <com.ormawasmart.app.util.BrandText android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+                android:letterSpacing="0.08" android:textSize="24sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:text="Kelola Organisasi, Lebih Mudah" android:textColor="@color/text_secondary" android:textSize="13sp" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:background="@drawable/bg_sheet_top" android:orientation="vertical" android:padding="28dp">
+
+            <TextView android:fontFamily="@font/inter_bold" style="@style/SectionTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Selamat datang kembali" android:textSize="22sp" />
+            <TextView style="@style/Caption" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp" android:layout_marginTop="2dp" android:text="Masuk untuk mengelola kegiatan organisasi Anda" />
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilEmail"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Email">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etEmail"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilPassword"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+                android:hint="Password" app:endIconMode="password_toggle">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPassword"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp">
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnLogin" style="@style/PrimaryButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Masuk" />
+                <ProgressBar android:id="@+id/progress" android:layout_width="28dp" android:layout_height="28dp"
+                    android:layout_gravity="center" android:indeterminateTint="@color/white" android:visibility="gone" />
+            </FrameLayout>
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnRegister"
+                style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Belum punya akun? Daftar sebagai Pengurus" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnServer"
+                style="@style/Widget.Material3.Button.TextButton" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Atur alamat server" android:textColor="@color/text_secondary" />
+
+            <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
